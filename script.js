@@ -56,8 +56,6 @@ function playGame(){
         }
     }
     
-    let humanSelection = getHumanChoice();
-    let computerSelection = getComputerChoice();
     playRound(getHumanChoice(), getComputerChoice());
     playRound(getHumanChoice(), getComputerChoice());
     playRound(getHumanChoice(), getComputerChoice());
