@@ -1,0 +1,6 @@
+- clone this repository and open the index.html file
+- enter your choices
+- open chrome dev tools
+- open console
+- there will be 5 rounds played
+- computer makes its choice randomly
