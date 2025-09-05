@@ -55,26 +55,14 @@ function playGame(){
             console.log("It's a draw!");
         }
     }
-    //1
+    
     let humanSelection = getHumanChoice();
     let computerSelection = getComputerChoice();
-    playRound(humanSelection, computerSelection);
-    //2
-    humanSelection = getComputerChoice();
-    computerSelection = getHumanChoice();
-    playRound(humanSelection, computerSelection);
-    //3
-    computerSelection = getComputerChoice();
-    humanSelection = getHumanChoice();
-    playRound(humanSelection, computerSelection);
-    //4
-    computerSelection = getComputerChoice();
-    humanSelection = getHumanChoice();
-    playRound(humanSelection, computerSelection);
-    //5
-    computerSelection = getComputerChoice();
-    humanSelection = getHumanChoice();
-    playRound(humanSelection, computerSelection);
+    playRound(getHumanChoice(), getComputerChoice());
+    playRound(getHumanChoice(), getComputerChoice());
+    playRound(getHumanChoice(), getComputerChoice());
+    playRound(getHumanChoice(), getComputerChoice());
+    playRound(getHumanChoice(), getComputerChoice());
 
     if(humanScore>computerScore){
         console.log("You won the game!");
